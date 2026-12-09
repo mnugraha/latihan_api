@@ -51,7 +51,7 @@ jobs:
           DB_HOST: 127.0.0.1
           DB_PORT: 3306
           DB_USER: root
-          DB_PASSWORD: nugraha
+          DB_PASSWORD: rootpassword
           DB_NAME: db_mahasiswa
           JWT_SECRET: rahasia_testing_github_actions_2026
           JWT_EXPIRES_IN: 1h
